@@ -1,10 +1,11 @@
 # SDLC
-SDLC Repository
-
-How do I interpret user needs and implement them into a program? How does creating “user stories” help with this?
 
 
-How do I approach developing programs? What Agile processes do I hope to incorporate into my future development work?
+## How do I interpret user needs and implement them into a program? How does creating “user stories” help with this?
+One way to interpret user needs and implement them into a program is to start by listening to those needs from the customers and clients, understanding what they want by asking questions, and turning them into tangible stories. A helpful process in creating user stories from the focus group used in the SNHU Travel project, was using a story format, such as, “As a__, I want to __, so that I can__.” This format determines a reasoning for a story, and helps build towards features that are meaningful, defines acceptable criteria, and has a clearer “Definition of Done.” Additionally, good communication between all parties, including the Scrum Team, Product Owner, and client, gives perspective, raises good questions, and provides clarity for the clients vision and something to take back to them when it doesn’t. 
 
+## How do I approach developing programs? What Agile processes do I hope to incorporate into my future development work?
+One way to approach developing programs is to build in small, working pieces. The slide show from the SNHU Travel project grew and changed incrementally, starting from a destination list to a slide show format, personal destinations to a detox/ wellness theme, and additional cosmetics fixes. Building these pieces in small steps made bigger changes easier to manage and complete. Learning from an Agile process, starting with high priority items keeps effort on what matters most in a program, and is easier to make smaller changes and shifts later on. Testing continuously is also an Agile process I will incorporate in future development. Test cases caught missing pieces and broken functionality early in the process when fixes were easier, quicker, and less costly to manage. This delivers quality and working software at the end of each sprint. 
 
-What does it mean to be a good team member in software development?
+## What does it mean to be a good team member in software development?
+A good team member in software development possesses many qualities that need to be balanced with the needs of the team. Communication is essential, whether it’s asking questions for clarification, helping others, or working in tandem to complete a story, as it keeps the team aligned, prevents misunderstandings/ assumptions, and pinpoints problems before they disrupt completely. During the SNHU Travel project, many specific questions were asked to the Product Owner from the tester and developer, that required clearly worded answers for the team to comprehend, but also clearly stated questions for the Product Owner to verbalize answers to. A good team member also understands each role and its responsibilities, from the Product Owner who prioritizes the product backlog, the developer who builds the user stories, and the tester who instills quality in a product. Lastly, a great team member takes ownership and responsibility in one's work and the team’s shared goals, stays open to feedback and changes, and honors their commitments. 
